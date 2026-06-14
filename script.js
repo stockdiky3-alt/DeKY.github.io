@@ -588,9 +588,9 @@ scene.add(planet);
 //Ganti Deskripsi Planet
 const ringTexts = [
   'Galaxy From DeKY',//untuk deskripsi planet layer 1
-  "Hi Thanks Hadiahnya!",//untuk deskripsi planet layer 2
+  "Hi Aku Minta Maaf Yaa, Udah Bikin Risih Kemaren",//untuk deskripsi planet layer 2
   "♡♡",//untuk deskripsi planet layer 3
-  "01/08/2025",//untuk deskripsi planet layer 4
+  "14/06/2026",//untuk deskripsi planet layer 4
   ...(window.dataCCD && window.dataCCD.data.ringTexts ? window.dataCCD.data.ringTexts : [])
 ];
 
